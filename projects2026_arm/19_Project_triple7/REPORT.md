@@ -8,6 +8,8 @@
 
 **Folder:** `projects2026_arm/19_Project_triple7`
 
+**Repository:** <https://github.com/Fayzi-max/soc3050code-triple7> (private; branch `triple7-final`, tag `final`)
+
 Measurements come from three places:
 - **Wokwi run of 2026-12-10:** 1 128 s of use, with the `stats`, `arm` and `$SYS` output in §11.
 - **Host tests:** `host\run.bat`, 25 checks, 0 failed.
